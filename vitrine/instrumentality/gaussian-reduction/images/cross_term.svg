@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 320" width="780" height="320" font-family="Times New Roman, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000000"/>
+    </marker>
+    <marker id="arrr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#777777"/>
+    </marker>
+  </defs>
+
+  <!-- optical axis -->
+  <line x1="50" y1="180" x2="700" y2="180" stroke="#000000" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="710" y="184" font-size="15" font-style="italic">z</text>
+
+  <!-- component 1 -->
+  <line x1="150" y1="90" x2="150" y2="270" stroke="#000000" stroke-width="2"/>
+  <text x="128" y="80" font-size="15" font-style="italic">φ₁</text>
+
+  <!-- component 2 -->
+  <line x1="450" y1="90" x2="450" y2="270" stroke="#000000" stroke-width="2"/>
+  <text x="428" y="80" font-size="15" font-style="italic">φ₂</text>
+
+  <!-- ray without the first bend (dashed): would arrive at y1 -->
+  <line x1="150" y1="100" x2="450" y2="100" stroke="#999999" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="185" y="92" font-size="12" fill="#777777" font-style="italic">no first bend</text>
+
+  <!-- actual ray -->
+  <line x1="60" y1="100" x2="150" y2="100" stroke="#333333" stroke-width="1.8"/>
+  <line x1="150" y1="100" x2="450" y2="140" stroke="#333333" stroke-width="1.8"/>
+  <line x1="450" y1="140" x2="615" y2="190" stroke="#333333" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <!-- heights -->
+  <line x1="100" y1="180" x2="100" y2="100" stroke="#888888" stroke-width="1"/>
+  <text x="104" y="146" font-size="14" font-style="italic">y₁</text>
+
+  <line x1="440" y1="180" x2="440" y2="140" stroke="#888888" stroke-width="1"/>
+  <text x="420" y="163" font-size="14" font-style="italic">y₂</text>
+
+  <!-- height difference at the second component -->
+  <line x1="468" y1="100" x2="468" y2="140" stroke="#777777" stroke-width="1.2" marker-start="url(#arrr)" marker-end="url(#arrr)"/>
+  <text x="476" y="124" font-size="14" font-style="italic">Δy = φ₁τ y₁</text>
+</svg>

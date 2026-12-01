@@ -45,6 +45,10 @@ The intermediate quantity τ, not the physical length t, is what enters every fo
 
 The rest of this note is a derivation of the first row—the reduction formula—and of the two shifts, using nothing but the two elementary steps of paraxial ray transfer.
 
+![Two-component system and its equivalent reduction.](./images/gaussian_reduction.svg)
+
+**Figure 1.** The two-component system (black) collapsed into an equivalent system (green). Each black plane is one thin component, whose two principal planes therefore coincide (P₁ = P₁′ and P₂ = P₂′); t is the directed gap between them. The green planes P and P′ are the front and rear principal planes of the equivalent system, shifted by d from P₁ and by d′ from P₂′ respectively—for separated converging components they can sit inside the system, with P′ *before* P (as drawn, not to scale). A parallel ray enters at height y₁, is bent by the first component, reaches the second component at the reduced height y₂ < y₁, and crosses the axis at F′, the rear focal point of the equivalent system. The dashed green path is the same ray for the reduced system: straight at height y₁ up to P, bent there once, and arriving at the same F′. Because both the solid and dashed rays end at F′, the two systems are indistinguishable as far as a parallel bundle is concerned.
+
 ## 3. The machinery: two shear moves
 
 A ray is a state vector
@@ -135,7 +139,13 @@ $$
 -\phi_2\,y_2 = -\phi_2 y_1 + \phi_1\phi_2\,\tau\, y_1,
 $$
 
-and the term $-\phi_1\phi_2\tau$ is precisely that correction. It is the penalty for the fact that "bend, slide, bend" is not the same as "bend twice at the same height": the first component alters the height at which the second one can act. Two signatures support this reading:
+and the term $-\phi_1\phi_2\tau$ is precisely that correction. It is the penalty for the fact that "bend, slide, bend" is not the same as "bend twice at the same height": the first component alters the height at which the second one can act.
+
+![Height bookkeeping behind the cross term.](./images/cross_term.svg)
+
+**Figure 2.** Where the $-\phi_1\phi_2\tau$ term comes from. The dashed grey line is the parallel ray as it would travel had the first component not bent it: it would cross the second component at height $y_1$. The solid ray is the actual one: the first bend tilts it downward, so over the intermediate space its height falls by $\Delta y = \phi_1\tau y_1$, and it meets the second component at the lower height $y_2 = (1-\phi_1\tau)y_1$ (schematic, not to scale). The second component therefore acts on a ray sitting at $y_2$ rather than $y_1$, and the deflection it supplies differs from $-\phi_2 y_1$ by exactly $\phi_1\phi_2\tau y_1$—the quadratic cross term in the system power. No gap ($\tau = 0$) and no first bend ($\phi_1 = 0$) both make $\Delta y$ vanish, which is why the correction disappears in either limit.
+
+Two signatures support this reading:
 
 - The correction is proportional to the gap τ. In *contact (τ → 0)* the formula reduces to the additive rule $\phi \to \phi_1 + \phi_2$, the familiar diopter addition of glued lenses in air.
 - The correction is quadratic in the powers: it needs *both* components, each contributing one bend. A single component (φ₂ = 0) leaves $\phi = \phi_1$ unchanged, as it must.
