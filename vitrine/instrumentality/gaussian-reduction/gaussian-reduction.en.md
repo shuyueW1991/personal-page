@@ -35,6 +35,16 @@ Each component *i* is thin, meaning its bending happens in a plane: the front (o
 
 The intermediate quantity τ, not the physical length t, is what enters every formula. That is not a stylistic choice: in the paraxial skeleton of optics any drift in ray height is proportional to the *optical* length t/n, and mixing bare lengths and indices is precisely how sign and scale errors creep in (Section 6 returns to this).
 
+### 2.1 Principal planes: which P is which
+
+**The subscript is the whole story.** $P_1$, $P_1'$, $P_2$, $P_2'$ belong to the two *original components*; $P$, $P'$ (no subscript) belong to the *equivalent system* produced by the reduction. Both pairs mean the same thing—front (object-side) and rear (image-side) principal plane—only the system differs.
+
+Every optical component, however complicated, bends light *as if* the incoming rays entered at one plane and the outgoing rays left at another. These two planes are its principal planes: the front principal plane $P_i$, from which the object distance of component $i$ is measured, and the rear principal plane $P_i'$, from which its image distance is measured. (Their defining property: they are conjugate planes of unit, erect transverse magnification—a segment lying exactly in $P_i$ is imaged into $P_i'$ with the same height and orientation.) For a **thin** component the bending happens in a single plane, so the two coincide, $P_1 = P_1'$ and $P_2 = P_2'$; in Figure 1 each component is therefore one black line. For a real thick lens they are generally distinct planes separated by the lens thickness, but that gap is *inside* the component and invisible to the outside.
+
+The gap between components, t, is always measured between principal planes—from the first component's rear plane $P_1'$ to the second component's front plane $P_2$—so its definition survives even when the components are thick; for thin ones it is simply the lens-to-lens spacing.
+
+After the reduction there is again a system with two principal planes, $P$ and $P'$, and they are generally **separated**, because the equivalent system has swallowed the interior gap t: the reduction cannot make that distance vanish, it can only push it out of the ray path and encode it in the positions of the two planes. The shifts $d$ and $d'$ say where: $P$ lies a directed distance $d$ after $P_1$, and $P'$ a directed distance $d'$ from $P_2'$ (negative: before it). The two planes can end up almost anywhere—inside the system between the components, or crossed in either order, as in Figure 1 where $P'$ sits *before* $P$. What is fixed is that the reduced system reproduces the ray transfer of the original (Section 4), so any ray that the pair of components would bend in two steps is bent in one step by the equivalent system instead.
+
 | Quantity | Result |
 |---|---|
 | System power | φ = φ₁ + φ₂ − φ₁φ₂τ |
@@ -47,7 +57,7 @@ The rest of this note is a derivation of the first row—the reduction formula�
 
 ![Two-component system and its equivalent reduction.](./images/gaussian_reduction.svg)
 
-**Figure 1.** The two-component system (black) collapsed into an equivalent system (green). Each black plane is one thin component, whose two principal planes therefore coincide (P₁ = P₁′ and P₂ = P₂′); t is the directed gap between them. The green planes P and P′ are the front and rear principal planes of the equivalent system, shifted by d from P₁ and by d′ from P₂′ respectively—for separated converging components they can sit inside the system, with P′ *before* P (as drawn, not to scale). A parallel ray enters at height y₁, is bent by the first component, reaches the second component at the reduced height y₂ < y₁, and crosses the axis at F′, the rear focal point of the equivalent system. The dashed green path is the same ray for the reduced system: straight at height y₁ up to P, bent there once, and arriving at the same F′. Because both the solid and dashed rays end at F′, the two systems are indistinguishable as far as a parallel bundle is concerned.
+**Figure 1.** The two-component system (black) collapsed into an equivalent system (green). Each black line is one thin component, whose two principal planes therefore coincide, P₁ = P₁′ and P₂ = P₂′ (subscripts label the original components; plain P and P′ label the equivalent system—§2.1); t is the directed gap between them. The green planes P and P′ are the front and rear principal planes of the equivalent system, shifted by d from P₁ and by d′ from P₂′ respectively—for separated converging components they can sit inside the system, with P′ *before* P (as drawn, not to scale). A parallel ray enters at height y₁, is bent by the first component, reaches the second component at the reduced height y₂ < y₁, and crosses the axis at F′, the rear focal point of the equivalent system. The dashed green path is the same ray for the reduced system: straight at height y₁ up to P, bent there once, and arriving at the same F′. Because both the solid and dashed rays end at F′, the two systems are indistinguishable as far as a parallel bundle is concerned.
 
 ## 3. The machinery: two shear moves
 
